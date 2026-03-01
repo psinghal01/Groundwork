@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.sample
+README.md
+Taskfile.yml
+.golangci.yml
+Dockerfile
+.dockerignore
+tmp
+bin
